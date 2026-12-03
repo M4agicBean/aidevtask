@@ -1,0 +1,24 @@
+Usunięte 'Odczyn opadania krwinek czerwonych': Pusta nazwa lub wartość
+Hemoglobina.: unit 'g/dl' -> null (brak w wierszu)
+Usunięte 'Hematokryt': Pusta nazwa lub wartość
+Usunięte 'Erytrocyty': Pusta nazwa lub wartość
+Usunięte 'Leukocyty.': Pusta nazwa lub wartość
+Usunięte 'Krwinki płytkowe': Pusta nazwa lub wartość
+Usunięte 'średnia masa hemoglobiny': Pusta nazwa lub wartość
+Usunięte 'średnie stężenie hemoglobiny': Pusta nazwa lub wartość
+Usunięte 'średnia objętość erytrocytów': Pusta nazwa lub wartość
+Usunięte 'AlAT': Pusta nazwa lub wartość
+Usunięte 'Mocz - odczyn.': Pusta nazwa lub wartość
+Usunięte 'Mocz - Ciężar właściwy': Pusta nazwa lub wartość
+Usunięte 'Mocz - Bez zmian': Pusta nazwa lub wartość
+Usunięte 'Mocz - Białko.': Pusta nazwa lub wartość
+Usunięte 'Mocz - Cukier.': Pusta nazwa lub wartość
+Usunięte 'Mocz - Ciała ketonowe.': Pusta nazwa lub wartość
+Usunięte 'Mocz - Bilirubina.': Pusta nazwa lub wartość
+Usunięte 'Mocz - Urobilinogen.': Pusta nazwa lub wartość
+Usunięte 'Mocz - Krew.': Pusta nazwa lub wartość
+Usunięte 'Nabłonki.': Pusta nazwa lub wartość
+Usunięte 'Krwinki białe': Pusta nazwa lub wartość
+Usunięte 'Krwinki czerwone.': Pusta nazwa lub wartość
+Usunięte 'Waleczki.': Pusta nazwa lub wartość
+Usunięte 'Składniki mineralne': Pusta nazwa lub wartość

@@ -1,0 +1,139 @@
+{
+  "sections": [
+    {
+      "path": [
+        "Hematologia",
+        "Morfologia krwi"
+      ],
+      "tests": [
+        {
+          "name": "Leukocyty (WBC)",
+          "value": "9,8",
+          "unit": "10^9/L",
+          "reference": "4,0 — 10,0",
+          "flag": null
+        },
+        {
+          "name": "Erytrocyty (RBC)",
+          "value": "4,89",
+          "unit": "10^12/L",
+          "reference": "3,7 — 5,1",
+          "flag": null
+        },
+        {
+          "name": "Hemoglobina (HGB)",
+          "value": "15,6",
+          "unit": "g/dL",
+          "reference": null,
+          "flag": "↑"
+        },
+        {
+          "name": "Hematokryt (HCT)",
+          "value": "45,3",
+          "unit": "%",
+          "reference": "33,0 — 45,0",
+          "flag": "↑"
+        },
+        {
+          "name": "Średnia objętość erytrocytów (MCV)",
+          "value": "93,0",
+          "unit": "fL",
+          "reference": "80,0 — 98,0",
+          "flag": null
+        },
+        {
+          "name": "Średnia masa HGB w erytrocytach (MCH)",
+          "value": "31,8",
+          "unit": "pg",
+          "reference": "27,0 — 33,0",
+          "flag": null
+        },
+        {
+          "name": "Średnie stężenie HGB w erytrocytach (MCHC)",
+          "value": "34,3",
+          "unit": null,
+          "reference": "31,0 — 36,0",
+          "flag": null
+        },
+        {
+          "name": "Wskaźnik anizocytozy erytrocytów (RDW)",
+          "value": "12,2",
+          "unit": "%",
+          "reference": "11,5 — 14,5",
+          "flag": null
+        },
+        {
+          "name": "Płytki krwi (PLT)",
+          "value": "261",
+          "unit": "10^9/L",
+          "reference": "130 — 450",
+          "flag": null
+        },
+        {
+          "name": "Płytkokryt (PCT)",
+          "value": "0,24",
+          "unit": "%",
+          "reference": "0,12 — 0,36",
+          "flag": null
+        },
+        {
+          "name": "Wskaźnik anizocytozy płytek krwi (PDW)",
+          "value": "16,8",
+          "unit": "%",
+          "reference": "11,0 — 18,0",
+          "flag": null
+        },
+        {
+          "name": "Średnia objętość płytki krwi (MPV)",
+          "value": "9,3",
+          "unit": "fL",
+          "reference": "7,0 — 13,0",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "path": [
+        "Hematologia",
+        "Rozdział automatyczny leukocytów:"
+      ],
+      "tests": [
+        {
+          "name": "Limfocyty (LYMPH)",
+          "value": "3,62",
+          "unit": "10^9/L",
+          "reference": "1,5 — 3,5",
+          "flag": "↑"
+        },
+        {
+          "name": "Monocyty (MON)",
+          "value": "0,77",
+          "unit": "10^9/L",
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Limfocyty (LYMPH%)",
+          "value": "37,0",
+          "unit": "%",
+          "reference": "20,0 — 45,0",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "path": [
+        "Biochemia"
+      ],
+      "tests": [
+        {
+          "name": "Aminotransferaza alaninowa (ALT) (I17)",
+          "value": "37,0",
+          "unit": "IU/L",
+          "reference": "< 33,0",
+          "flag": "↑"
+        }
+      ]
+    }
+  ]
+}

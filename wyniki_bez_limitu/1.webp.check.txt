@@ -1,0 +1,14 @@
+Hemoglobina (HGB): reference '11,7 — 15,1' -> null (brak w wierszu)
+Średnie stężenie HGB w erytrocytach (MCHC): unit 'g/dl' -> null (brak w wierszu)
+Usunięte 'Wskaźniki płytkowe:': Pusta nazwa lub wartość
+Usunięte Neutrofily (NEU) = 5,17: Nazwa nie jest w OCR
+Monocyty (MON): reference '0,2 — 0,8' -> null (brak w wierszu)
+Usunięte Eozynofily (EOS) = 0,2: Nazwa nie jest w OCR
+Usunięte Bazofily (BASO) = 0,03: Nazwa nie jest w OCR
+Usunięte Neutrofily (NEU%) = 52,8: Nazwa nie jest w OCR
+Usunięte Monocyty (MON%) = 7,9: OCR nie odczytał wartości obok nazwy
+Usunięte Eozynofily (EOS%) = 2,0: Nazwa nie jest w OCR
+Usunięte Bazofily (BASO%) = 0,3: Nazwa nie jest w OCR
+Usunięte Kreatynina w surowicy (M37) = 0,79: OCR nie odczytał wartości obok nazwy
+Cholesterol LDL bezpośrednio zmierzony (K03): reference '<70 - Dla bardzo dużego ryzyka =>>10% wg skali SCORE <100 - Dla dużego ryzyka 5-10% wg skali SCORE <115 - Dla umiarkowanego lub małego ryzyka <5% wg skali SCORE' -> null (brak w wierszu)
+Kwas moczowy w surowicy: flag '↑' -> null (brak w wierszu)

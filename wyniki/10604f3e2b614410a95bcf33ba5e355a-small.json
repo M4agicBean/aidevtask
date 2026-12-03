@@ -1,0 +1,37 @@
+{
+  "sections": [
+    {
+      "path": [],
+      "tests": [
+        {
+          "name": "LH (ICD-9: L67)",
+          "value": "15,70",
+          "unit": "mIU/ml",
+          "reference": "1,70 - 8,60",
+          "flag": "H"
+        },
+        {
+          "name": "Estradiol (ICD-9: K99)",
+          "value": "24,70",
+          "unit": "pg/ml",
+          "reference": "11,30 - 43,20",
+          "flag": null
+        },
+        {
+          "name": "Progesteron (ICD-9: N55)",
+          "value": "0,46",
+          "unit": "ng/ml",
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Prolaktyna (ICD-9: N59)",
+          "value": "541",
+          "unit": "mIU/l",
+          "reference": "86 - 324",
+          "flag": "H"
+        }
+      ]
+    }
+  ]
+}

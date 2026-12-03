@@ -1,0 +1,27 @@
+Nagłówek 'LABWET POZNAŃ' usunięty ze ścieżki!
+Nagłówek 'WYNIKI' usunięty ze ścieżki!
+Usunięte 'Głęb. analizy ogólne': Pusta nazwa lub wartość
+Usunięte 'Gęstość wzorca': Pusta nazwa lub wartość
+Usunięte 'Białko moczu': Pusta nazwa lub wartość
+Usunięte 'Przyrostkość': Pusta nazwa lub wartość
+Usunięte Ogólny = 52.9: Nazwa nie jest w OCR
+Usunięte Cholesterol = Nieobecna (-): Nazwa nie jest w OCR
+Usunięte Kolesterol = Nieobecna (-): Nazwa nie jest w OCR
+Usunięte Triglicerydy = Nieobecna (-): Nazwa nie jest w OCR
+Usunięte Białko krwi = Nieobecna (-): Nazwa nie jest w OCR
+Usunięte Białko śluzowe = Nieobecna (-): Nazwa nie jest w OCR
+Usunięte 'Urobilinogen': Pusta nazwa lub wartość
+Usunięte 'Urobilin': Pusta nazwa lub wartość
+Usunięte 'Nalotnik': Pusta nazwa lub wartość
+Usunięte Nalotnik wątrobowy = Podejrzewny w w.p.: Nazwa nie jest w OCR
+Usunięte 'Nalotnik żółci': Pusta nazwa lub wartość
+Usunięte Nalotnik = 6 - 10: Nazwa nie jest w OCR
+Usunięte Erytrocyty = 5 - 1: Nazwa nie jest w OCR
+Usunięte 'Opsi': Pusta nazwa lub wartość
+Usunięte 'Świeże': Pusta nazwa lub wartość
+Usunięte 'Zielone': Pusta nazwa lub wartość
+Usunięte 'Kwasowe': Pusta nazwa lub wartość
+Usunięte 'Miazgowe': Pusta nazwa lub wartość
+Usunięte 'Fajczaki': Pusta nazwa lub wartość
+Usunięte 'Białko łaktozowe': Pusta nazwa lub wartość
+Usunięte 'Płomienie': Pusta nazwa lub wartość

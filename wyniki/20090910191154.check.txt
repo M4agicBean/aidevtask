@@ -1,0 +1,5 @@
+Usunięte LEUKOCYTY = 7,80x10^3: OCR nie odczytał wartości obok nazwy
+Usunięte LIMFOCYTY = 2,90x10^3: OCR nie odczytał wartości obok nazwy
+Usunięte MXD = 0,90x10^3: OCR nie odczytał wartości obok nazwy
+Usunięte ERYTROCYTY = 5,19x10^6: OCR nie odczytał wartości obok nazwy
+Usunięte PŁYTKI = 245,0x10^3: OCR nie odczytał wartości obok nazwy

@@ -1,0 +1,4 @@
+ALT: unit 'U/l' -> null (brak w wierszu)
+AST: unit 'U/l' -> null (brak w wierszu)
+CRP: unit 'mg/l' -> null (brak w wierszu)
+Nagłówek 'Analytyka' usunięty ze ścieżki!

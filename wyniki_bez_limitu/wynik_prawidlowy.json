@@ -1,0 +1,72 @@
+{
+  "sections": [
+    {
+      "path": [],
+      "tests": [
+        {
+          "name": "CD3+",
+          "value": "80,13",
+          "unit": null,
+          "reference": "56 - 86",
+          "flag": null
+        },
+        {
+          "name": "CD3+CD8+",
+          "value": "37,09",
+          "unit": null,
+          "reference": "13 - 39",
+          "flag": null
+        },
+        {
+          "name": "CD3+CD4+",
+          "value": "42,93",
+          "unit": null,
+          "reference": "33 - 58",
+          "flag": null
+        },
+        {
+          "name": "*CD4/CD8",
+          "value": "1,16",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "CD16+CD56+",
+          "value": "8,95",
+          "unit": null,
+          "reference": "5 - 26",
+          "flag": null
+        },
+        {
+          "name": "CD19+",
+          "value": "9,47",
+          "unit": null,
+          "reference": "5 - 22",
+          "flag": null
+        },
+        {
+          "name": "*CD19+CD5+",
+          "value": "2,1",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "WBC",
+          "value": "6,36",
+          "unit": "tys/µl",
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Limfocyty",
+          "value": "31,1",
+          "unit": "%",
+          "reference": null,
+          "flag": null
+        }
+      ]
+    }
+  ]
+}

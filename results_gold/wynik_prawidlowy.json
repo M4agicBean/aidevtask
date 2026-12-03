@@ -1,0 +1,106 @@
+{
+  "sections": [
+    {
+      "path": [],
+      "tests": [
+        {
+          "name": "CD3+",
+          "value": "80,13",
+          "unit": "%",
+          "reference": "56 - 86",
+          "flag": null
+        },
+        {
+          "name": "CD3+",
+          "value": "1570,06",
+          "unit": "μ",
+          "reference": "723 - 2737",
+          "flag": null
+        },
+        {
+          "name": "CD3+CD8+",
+          "value": "37,09",
+          "unit": "%",
+          "reference": "13 - 39",
+          "flag": null
+        },
+        {
+          "name": "CD3+CD8+",
+          "value": "726,73",
+          "unit": "μ",
+          "reference": "220 – 1129",
+          "flag": null
+        },
+        {
+          "name": "CD3+CD4+",
+          "value": "42,93",
+          "unit": "%",
+          "reference": "33 - 58",
+          "flag": null
+        }, {
+          "name": "CD3+CD4+",
+          "value": "841,19",
+          "unit": "μ",
+          "reference": "404 - 1612",
+          "flag": null
+        },
+        {
+          "name": "*CD4/CD8",
+          "value": "1,16",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "CD16+CD56+",
+          "value": "8,95",
+          "unit": "%",
+          "reference": "5 - 26",
+          "flag": null
+        },
+        {
+          "name": "CD16+CD56+",
+          "value": "175,32",
+          "unit": "μ",
+          "reference": "84 - 724",
+          "flag": null
+        },
+        {
+          "name": "CD19+",
+          "value": "9,47",
+          "unit": "%",
+          "reference": "5 - 22",
+          "flag": null
+        },
+        {
+          "name": "CD19+",
+          "value": "185,58",
+          "unit": "μ",
+          "reference": "80 - 616",
+          "flag": null
+        },
+        {
+          "name": "*CD19+CD5+",
+          "value": "2,1",
+          "uni": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "WBC",
+          "value": "6,36",
+          "unit": "tys/μl",
+          "reference": "3,98 – 10,04",
+          "flag": null
+        },
+        {
+          "name": "Limfocyty",
+          "value": "31,1",
+          "unit": "%",
+          "reference": "20 – 40",
+          "flag": null
+        }
+      ]
+    }
+  ]
+}

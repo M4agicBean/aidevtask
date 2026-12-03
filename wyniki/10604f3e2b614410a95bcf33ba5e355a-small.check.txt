@@ -1,0 +1,3 @@
+Nagłówek 'Płeć' usunięty ze ścieżki!
+Nagłówek 'MĘŻCZYNA' usunięty ze ścieżki!
+Progesteron (ICD-9: N55): reference '<0,05 - 0,149' -> null (brak w wierszu)

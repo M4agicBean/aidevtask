@@ -1,0 +1,154 @@
+{
+  "sections": [
+    {
+      "path": ["Biochemia"],
+      "tests": [
+        {
+          "name": "ALT",
+          "value": "13",
+          "unit": "U/l",
+          "reference": "[5 - 42]",
+          "flag": null
+        },
+        {
+          "name": "AST",
+          "value": "19",
+          "unit": "U/l",
+          "reference": "[5 - 34]",
+          "flag": null
+        },
+        {
+          "name": "Cholesterol",
+          "value": "184",
+          "unit": "mg/dl",
+          "reference": "[160 - 200]",
+          "flag": null
+        },
+        {
+          "name": "Cholesterol HDL",
+          "value": "59",
+          "unit": "mg/dl",
+          "reference": "[30 - 75]",
+          "flag": null
+        },
+        {
+          "name": "Cholesterol LDL",
+          "value": "107",
+          "unit": "mg/dl",
+          "reference": "[66 - 130]",
+          "flag": null
+        },
+        {
+          "name": "Trójglicerydy",
+          "value": "92",
+          "unit": "mg/dl",
+          "reference": "[35 - 135]",
+          "flag": null
+        },
+        {
+          "name": "Kreatynina",
+          "value": "0,69",
+          "unit": "mg/dl",
+          "reference": "[0,5 - 0,9]",
+          "flag": null
+        },
+        {
+          "name": "Mocznik",
+          "value": "48,1",
+          "unit": "mg/dl",
+          "reference": "[15 - 40]",
+          "flag": "▲"
+        },
+        {
+          "name": "Żelazo",
+          "value": "65",
+          "unit": "μg/dl",
+          "reference": "[37 - 145]",
+          "flag": null
+        },
+        {
+          "name": "Sód",
+          "value": "140,4",
+          "unit": "mmol/l",
+          "reference": "[135 - 145]",
+          "flag": null
+        },
+        {
+          "name": "Potas",
+          "value": "3,81",
+          "unit": "mmol/l",
+          "reference": "[3,5 - 5]",
+          "flag": null
+        },
+        {
+          "name": "CRP",
+          "value": "4,79",
+          "unit": "mg/l",
+          "reference": "[0 - 5]",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "path": ["Hematologia", "Morfologia krwi pełnej"],
+      "tests": [
+        {
+          "name": "WBC",
+          "value": "4,60",
+          "unit": "10^3/μl",
+          "reference": "[4 - 11]",
+          "flag": null
+        },
+        {
+          "name": "RBC",
+          "value": "4,27",
+          "unit": "10^6/μl",
+          "reference": "[4 - 5,4]",
+          "flag": null
+        },
+        {
+          "name": "HGB",
+          "value": "12,2",
+          "unit": "g/dl",
+          "reference": "[11,5 - 15]",
+          "flag": null
+        },
+        {
+          "name": "HCT",
+          "value": "36,4",
+          "unit": "%",
+          "reference": "[35 - 47]",
+          "flag": null
+        },
+        {
+          "name": "MCV",
+          "value": "85,2",
+          "unit": "fl",
+          "reference": "[81 - 96]",
+          "flag": null
+        },
+        {
+          "name": "MCH",
+          "value": "28,6",
+          "unit": "pg",
+          "reference": "[27 - 34]",
+          "flag": null
+        },
+        {
+          "name": "MCHC",
+          "value": "33,5",
+          "unit": "g/dl",
+          "reference": "[32 - 37]",
+          "flag": null
+        },
+        {
+          "name": "RDW-SD",
+          "value": "40,8",
+          "unit": "fl",
+          "reference": null,
+          "flag": null
+        }
+      ]
+    }
+  ]
+}

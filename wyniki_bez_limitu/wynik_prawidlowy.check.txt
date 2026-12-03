@@ -1,0 +1,10 @@
+Nagłówek 'Ocena subpopulacji limfocytów krwi obwodowej (immunofenotyp)' usunięty ze ścieżki!
+CD3+: unit '%' -> null (brak w wierszu)
+CD3+CD8+: unit '%' -> null (brak w wierszu)
+CD3+CD4+: unit '%' -> null (brak w wierszu)
+*CD4/CD8: flag '*' -> null (brak w wierszu)
+CD16+CD56+: unit '%' -> null (brak w wierszu)
+CD19+: unit '%' -> null (brak w wierszu)
+*CD19+CD5+: flag '*' -> null (brak w wierszu)
+WBC: reference '3,98 - 10,04 tys/µl' -> null (brak w wierszu)
+Limfocyty: reference '20 - 40 %' -> null (brak w wierszu)

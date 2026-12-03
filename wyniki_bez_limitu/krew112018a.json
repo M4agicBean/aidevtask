@@ -1,0 +1,72 @@
+{
+  "sections": [
+    {
+      "path": [
+        "Badania ogólne"
+      ],
+      "tests": [
+        {
+          "name": "Hemoglobina.",
+          "value": "16,50",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        }
+      ]
+    },
+    {
+      "path": [],
+      "tests": [
+        {
+          "name": "Wynik badania HBs",
+          "value": "HBs-Ag-ujemny",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Wynik badania HIV",
+          "value": "anty-HIV-ujemny",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Wynik badania HCV",
+          "value": "anty-HCV-ujemny",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Wynik testu kilowego",
+          "value": "ujemny",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Wynik badania RNA-HCV.",
+          "value": "RNA-HCV ujemny",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Wynik badania RNA-HIV.",
+          "value": "RNA-HIV ujemny",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        },
+        {
+          "name": "Wynik badania DNA-HBV.",
+          "value": "DNA-HBV ujemny",
+          "unit": null,
+          "reference": null,
+          "flag": null
+        }
+      ]
+    }
+  ]
+}

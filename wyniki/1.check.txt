@@ -1,0 +1,12 @@
+Hemoglobina (HGB): reference '11,7 — 15,1' -> null (brak w wierszu)
+Usunięte 'Wskaźniki czerwonekrwinkowe:': Pusta nazwa lub wartość
+Średnie stężenie HGB w erytrocytach (MCHC): unit 'g/dl' -> null (brak w wierszu)
+Usunięte 'Wskaźniki płytkowe:': Pusta nazwa lub wartość
+Usunięte Neutrofily (NEU) = 5,17: Nazwa nie jest w OCR
+Monocyty (MON): reference '0,2 — 0,8' -> null (brak w wierszu)
+Usunięte Eozynofily (EOS) = 0,2: Nazwa nie jest w OCR
+Usunięte Bazofily (BASO) = 0,03: Nazwa nie jest w OCR
+Usunięte Neutrofily (NEU%) = 52,8: Nazwa nie jest w OCR
+Usunięte Monocyty (MON%) = 7,9: OCR nie odczytał wartości obok nazwy
+Usunięte Eozynofily (EOS%) = 2,0: Nazwa nie jest w OCR
+Usunięte Bazofily (BASO%) = 0,3: Nazwa nie jest w OCR
